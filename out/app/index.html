@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday 2026 deal finder</title>
+<meta name="description" content="44 real Black Friday and Cyber Monday deals, each checked on 28 November 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <span class="beacon" aria-hidden="true">&#9679;</span>
+    <div>
+      <h1><a href="#/">Bargain Beacon</a></h1>
+      <p class="tagline">Black Friday 2026, checked deal by deal</p>
+    </div>
+  </div>
+  <p id="stats" class="stats"></p>
+</header>
+
+<section class="toolbar" aria-label="Find a deal">
+  <label class="search-label">Search
+    <input id="search" type="search" placeholder="Try &quot;Sony&quot;, &quot;OLED&quot;, &quot;vacuum&quot;&hellip;" autocomplete="off">
+  </label>
+  <label>Category
+    <select id="category"></select>
+  </label>
+  <label>Store
+    <select id="store"></select>
+  </label>
+  <label>At least
+    <select id="discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off</option>
+      <option value="30">30% off</option>
+      <option value="40">40% off</option>
+      <option value="50">50% off</option>
+    </select>
+  </label>
+  <label>Verdict
+    <select id="verdict">
+      <option value="All">Any verdict</option>
+      <option value="New low">New low</option>
+      <option value="Strong deal">Strong deal</option>
+      <option value="Fair deal">Fair deal</option>
+      <option value="Weak deal">Weak deal</option>
+    </select>
+  </label>
+  <label>Sort
+    <select id="sort">
+      <option value="best">Best first</option>
+      <option value="discount">Biggest discount</option>
+      <option value="saving">Biggest saving</option>
+      <option value="price-asc">Price: low to high</option>
+      <option value="price-desc">Price: high to low</option>
+    </select>
+  </label>
+</section>
+
+<p id="count" class="count" aria-live="polite"></p>
+<main id="app"></main>
+
+<footer>
+  <p>Every price on this board was read on 28 November 2026 from a deals roundup that names the store, and each deal says where. Prices move during Black Friday — check the price at the store before you buy. Bargain Beacon is an independent guide, not a store, and is not affiliated with Amazon, Best Buy, Dell, Google, Steam or Target.</p>
+  <p><a href="#/">All deals</a> &middot; <a href="#/deal/sony-xm6">Today's best headphone deal</a> &middot; <a href="?sort=discount">Biggest discounts</a></p>
+</footer>
+</body>
+</html>
