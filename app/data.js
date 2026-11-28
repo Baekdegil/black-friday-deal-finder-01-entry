@@ -8,8 +8,8 @@
 // (a small cut or an inflated usual price). `also` lists the same product's
 // price at other stores where a source gave one, so shoppers can compare.
 
-export const CHECKED_AT = "2026-11-28T13:25:00Z";
-export const CHECKED_LABEL = "28 Nov 2026, 13:25 UTC";
+export const CHECKED_AT = "2026-11-28T13:16:00Z";
+export const CHECKED_LABEL = "28 Nov 2026, 13:16 UTC";
 
 export const deals = [
   {
