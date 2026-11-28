@@ -81,7 +81,7 @@ export function detailHtml(deal) {
     <h3>Is it really a deal?</h3>
     <p>${escapeHtml(deal.evidence)}</p>
     <h3>Where the price was read</h3>
-    <p>Checked 28 Nov 2026, 10:35 UTC. Source: ${escapeHtml(deal.source)}. Sale ends ${escapeHtml(deal.ends)}.</p>
+    <p>Checked 28 Nov 2026, 13:25 UTC. Source: ${escapeHtml(deal.source)}. Sale ends ${escapeHtml(deal.ends)}.</p>
     ${
       compare
         ? `<h3>Same product, other stores</h3>
